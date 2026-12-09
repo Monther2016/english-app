@@ -1,6 +1,6 @@
 {
-  "name": "إنجليزي مع مستر محمد رمضان",
-  "short_name": "إنجليزي",
+  "name": "M.Ramadan",
+  "short_name": "M.Ramadan",
   "description": "حصص ودريلات إنجليزي مع مستر محمد رمضان، بتشتغل بدون إنترنت.",
   "lang": "ar",
   "dir": "rtl",
@@ -11,8 +11,23 @@
   "background_color": "#0b1524",
   "theme_color": "#d8e7f5",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

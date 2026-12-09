@@ -1,4 +1,4 @@
-const CACHE = 'english-app-v3';
+const CACHE = 'english-app-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
