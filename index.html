@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#d8e7f5">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="M.Ramadan">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>M.Ramadan</title>
-<script>try{if(sessionStorage.getItem('nla-splash')==='1'){document.documentElement.setAttribute('data-nosplash','')}else{sessionStorage.setItem('nla-splash','1')}}catch(e){}</script>
+<script>try{if(sessionStorage.getItem('nla-splash')==='1'){document.documentElement.setAttribute('data-nosplash','')}else{sessionStorage.setItem('nla-splash','1')}}catch(e){}</script><script>try{var nlaT=localStorage.getItem('nla-theme');if(nlaT!=='dark'&&nlaT!=='light'){nlaT=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}document.documentElement.setAttribute('data-theme',nlaT)}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1524'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23e8c56a' text-anchor='middle'%3ENL%3C/text%3E%3C/svg%3E">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -5261,6 +5261,147 @@ body {
   direction: rtl;
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
+</style>
+<style id="nla-theme">
+/* Dark mode for the M.Ramadan lessons app.
+   Light stays the default look; dark only re-points the design tokens the app already uses,
+   so every surface, button, hairline and the phonics "استمع" buttons flip together. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* base text + surfaces */
+  --text-primary: #e9eef5;
+  --text-secondary: rgba(233, 238, 245, 0.72);
+  --text-tertiary: rgba(233, 238, 245, 0.45);
+  --text-placeholder: rgba(233, 238, 245, 0.34);
+  --background: 214 32% 8%;
+  --background-2: #0d141d;
+  --background-3: #131c27;
+  --foreground: 210 32% 93%;
+  --card: 214 27% 12%;
+  --card-foreground: 210 32% 93%;
+  --popover: 214 27% 12%;
+  --popover-foreground: 210 32% 93%;
+  --primary: 210 32% 93%;
+  --primary-foreground: 214 32% 9%;
+  --secondary: 214 22% 17%;
+  --secondary-foreground: 210 32% 93%;
+  --muted: 214 22% 16%;
+  --muted-foreground: 212 15% 68%;
+  --accent: 214 90% 62%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 74% 62%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 18% 25%;
+  --input: 214 18% 25%;
+  --ring: 214 90% 62%;
+  --hover: rgba(255, 255, 255, 0.06);
+  --active: rgba(255, 255, 255, 0.1);
+  --selected: rgba(255, 255, 255, 0.07);
+  --badge: rgba(255, 255, 255, 0.08);
+  --loading: rgba(255, 255, 255, 0.06);
+
+  /* design-system tokens used by every card, button and rule on the page */
+  --ds-background-1: #18222e;
+  --ds-background-2: #0f1620;
+  --ds-background-3: #2a3644;
+  --ds-foreground-1: #e9eef5;
+  --ds-foreground-2: rgba(233, 238, 245, 0.72);
+  --ds-foreground-3: rgba(233, 238, 245, 0.55);
+  --ds-foreground-4: rgba(233, 238, 245, 0.22);
+  --ds-foreground-5: rgba(233, 238, 245, 0.07);
+  --ds-hairline: rgba(233, 238, 245, 0.14);
+  --ds-muted: #1e2836;
+  --ds-on-primary: #0f1620;
+  --ds-success: #6fc2ad;
+  --ds-success-wash: rgba(111, 194, 173, 0.14);
+  --ds-danger: #ff7b84;
+  --ds-danger-wash: rgba(255, 123, 132, 0.14);
+  --ds-hover-strong: color-mix(in srgb, #e9eef5 12%, transparent);
+  --ds-hover-red: color-mix(in srgb, #ff7b84 8%, transparent);
+  --ds-scrim: rgba(4, 8, 13, 0.66);
+  --ds-shadow-control: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --ds-ring: 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --ds-elevation-0: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --ds-elevation-1: 0 2px 5px rgba(0, 0, 0, 0.45), 0 9px 10px rgba(0, 0, 0, 0.32), 0 21px 13px rgba(0, 0, 0, 0.2), 0 38px 16px rgba(0, 0, 0, 0.08);
+  --ds-elevation-2: var(--ds-ring), 0 6px 12px rgba(0, 0, 0, 0.5), 0 22px 23px rgba(0, 0, 0, 0.38), 0 50px 31px rgba(0, 0, 0, 0.24), 0 88px 37px rgba(0, 0, 0, 0.08);
+  --ds-elevation-3: 0 11px 24px rgba(0, 0, 0, 0.55), 0 44px 45px rgba(0, 0, 0, 0.42), 0 99px 62px rgba(0, 0, 0, 0.28), 0 176px 73px rgba(0, 0, 0, 0.1);
+  --file-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 6px 18px rgba(0, 0, 0, 0.4);
+  --file-low-stock: #e0aa63;
+
+  /* page-level values this app sets for itself */
+  --ds-page: #0f1620;
+  --ds-ink-2: rgb(233 238 245 / 0.8);
+  --ds-teal: #6fc2ad;
+}
+
+html[data-theme="dark"] body {
+  background: #0b1119;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: rgba(233, 238, 245, 0.34);
+}
+
+html[data-theme="dark"] img {
+  color-scheme: dark;
+}
+
+/* Theme switch: one small round button, always reachable on long lesson pages. */
+#nla-theme-toggle {
+  position: fixed;
+  z-index: 50;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 999px;
+  background: var(--ds-white);
+  color: var(--ds-ink);
+  box-shadow: var(--ds-elevation-1);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+#nla-theme-toggle:hover {
+  background: var(--ds-raised);
+}
+
+#nla-theme-toggle:focus-visible {
+  outline: 2px solid var(--ds-ink);
+  outline-offset: 2px;
+}
+
+#nla-theme-toggle svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+#nla-theme-toggle .nla-t-sun {
+  display: none;
+}
+
+html[data-theme="dark"] #nla-theme-toggle .nla-t-sun {
+  display: block;
+}
+
+html[data-theme="dark"] #nla-theme-toggle .nla-t-moon {
+  display: none;
+}
+
+/* keep the last line of every page clear of the button */
+#root {
+  padding-bottom: 68px;
+}
 </style>
 </head>
 <body>
@@ -19518,5 +19659,7 @@ react-router/dist/development/index.mjs:
 </script>
 <script>(function(){var s=document.getElementById('nla-splash');if(!s)return;var gone=false;function hide(){if(gone)return;gone=true;try{s.style.animation='none';s.style.transition='opacity .28s ease';s.style.opacity='0';}catch(e){}window.setTimeout(function(){try{s.remove()}catch(e){s.style.display='none'}},320);}document.addEventListener('click',hide,{once:true});document.addEventListener('touchstart',hide,{once:true,passive:true});window.setTimeout(hide,2600);})();</script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});}</script>
+<button id="nla-theme-toggle" type="button" aria-label="&#1575;&#1604;&#1608;&#1590;&#1593; &#1575;&#1604;&#1604;&#1610;&#1604;&#1610;" title="&#1575;&#1604;&#1608;&#1590;&#1593; &#1575;&#1604;&#1604;&#1610;&#1604;&#1610;" aria-pressed="false"><svg class="nla-t-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.8 14.3A8.6 8.6 0 0 1 9.7 3.2a.9.9 0 0 0-1.2-1.1A10.2 10.2 0 0 0 2 11.9 10.2 10.2 0 0 0 12.1 22a10.2 10.2 0 0 0 9.9-7.3.9.9 0 0 0-1.2-.4Z"/></svg><svg class="nla-t-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.1" fill="currentColor" stroke="none"/><path d="M12 2.8v2.1M12 19.1v2.1M4.9 12H2.8M21.2 12h-2.1M6.9 6.9 5.4 5.4M18.6 18.6l-1.5-1.5M17.1 6.9l1.5-1.5M5.4 18.6l1.5-1.5"/></g></svg></button>
+<script>(function(){var KEY='nla-theme',root=document.documentElement;var media=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;var btn=document.getElementById('nla-theme-toggle');function read(){try{var v=localStorage.getItem(KEY);return v==='dark'||v==='light'?v:null}catch(e){return null}}function paint(theme){root.setAttribute('data-theme',theme);var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.setAttribute('content',theme==='dark'?'#0b1119':'#d8e7f5');if(btn){var dark=theme==='dark';var label=dark?'\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0646\u0647\u0627\u0631\u064A':'\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064A\u0644\u064A';btn.setAttribute('aria-pressed',dark?'true':'false');btn.setAttribute('aria-label',label);btn.setAttribute('title',label);}}paint(read()||(media&&media.matches?'dark':'light'));if(btn){btn.addEventListener('click',function(){var next=root.getAttribute('data-theme')==='dark'?'light':'dark';paint(next);try{localStorage.setItem(KEY,next)}catch(e){}});}if(media&&media.addEventListener){media.addEventListener('change',function(e){if(!read())paint(e.matches?'dark':'light')});}})();</script>
 </body>
 </html>
